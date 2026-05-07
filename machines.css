@@ -1,0 +1,146 @@
+/* Contact Page */
+.contact-section {
+    padding: 4rem 5%;
+    background: #f8fafc;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+}
+
+.contact-info h2, .contact-form-wrap h2 {
+    font-size: 1.8rem;
+    color: #0f172a;
+    margin-bottom: 1.5rem;
+}
+
+.info-block {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+}
+
+.info-icon {
+    font-size: 1.5rem;
+    width: 40px;
+}
+
+.info-block h4 {
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.info-block p {
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 0.25rem;
+}
+
+.info-block a {
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.info-block a:hover {
+    color: #f59e0b;
+}
+
+/* Form */
+.contact-form-wrap {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.form-sub {
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.75rem;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #f59e0b;
+}
+
+.form-submit {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    padding: 1rem;
+}
+
+.form-disclaimer {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+/* Map */
+.map-section {
+    width: 100%;
+    line-height: 0;
+}
+
+.map-section iframe {
+    filter: grayscale(20%);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    .contact-form-wrap {
+        padding: 1.5rem;
+    }
+}
